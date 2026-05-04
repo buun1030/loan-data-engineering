@@ -1,0 +1,8 @@
+# Installed against the Airflow 2.10.2 constraints file (see Dockerfile).
+# Do NOT pin apache-airflow-providers-airbyte — let the constraints file decide.
+# dbt-bigquery is intentionally NOT here — it lives in /home/airflow/dbt-venv
+# to avoid dependency conflicts with Airflow.
+apache-airflow-providers-airbyte
+astronomer-cosmos==1.7.0
+psycopg2-binary
+faker

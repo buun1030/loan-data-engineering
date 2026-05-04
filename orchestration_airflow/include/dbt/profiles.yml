@@ -1,0 +1,14 @@
+los_transform:
+  outputs:
+    dev:
+      type: bigquery
+      method: service-account
+      project: los-data-pipeline
+      dataset: los_analytics
+      location: us-central1
+      keyfile: /opt/airflow/keys/sa.json
+      threads: 4
+      priority: interactive
+      job_execution_timeout_seconds: 300
+      job_retries: 1
+  target: dev
